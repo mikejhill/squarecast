@@ -5,9 +5,9 @@ conventions, and review expectations for Squarecast.
 
 ## Requirements
 
-- Node.js 20.19 or newer
+- Node.js 20.19 or newer, or 22 or newer for the Firestore Security Rules tests
 - npm
-- Java 21 for the Firebase Firestore emulator
+- Java 25 for the Firebase Firestore emulator
 - A modern browser for interactive testing
 
 ## Setup

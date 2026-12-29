@@ -102,7 +102,7 @@ Both also run on `main` pushes and manual dispatch.
 `.github/workflows/deploy-pages.yml` runs on `main` pushes and manual dispatch:
 
 1. install the locked dependency graph;
-2. install Java 21;
+2. install Java 25;
 3. start the Firestore emulator and run Security Rules tests;
 4. run coverage-gated unit tests;
 5. run strict TypeScript and build with the GitHub Pages base path;
