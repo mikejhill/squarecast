@@ -66,8 +66,8 @@ telemetry, remote logging, cookies, or application server. See the
 
 ## Local Development
 
-Squarecast requires Node.js 20.19 or newer, npm, and Java 21 for Firestore
-Security Rules tests.
+Squarecast requires Node.js 20.19 or newer and npm. The Firestore Security Rules
+tests need Node.js 22 or newer and Java 25.
 
 ```bash
 npm ci
