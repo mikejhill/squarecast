@@ -37,7 +37,7 @@ hot-module replacement.
 
 ```text
 .
-├── .github/workflows/       GitHub Pages CI/CD
+├── .github/workflows/       CI, security checks, and Pages deployment
 ├── docs/                    Technical and product documentation
 ├── public/                  Static public assets
 ├── src/

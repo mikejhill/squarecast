@@ -86,6 +86,17 @@ GitHub Workload Identity Federation. Give it only the permissions required to
 create Firebase Rules rulesets/releases and manage Firestore indexes. Do not use
 a downloaded service-account key or broad project Owner/Editor role.
 
+## Pull Request Checks
+
+- `.github/workflows/ci.yml` type checks, tests and builds on each supported
+  Node.js version, and runs the Security Rules tests in the Firestore emulator.
+  Its summary check is `ci-pass`.
+- `.github/workflows/security.yml` reviews dependency changes for known
+  vulnerabilities and scans the workflows with zizmor. Its summary check is
+  `security / pass`.
+
+Both also run on `main` pushes and manual dispatch.
+
 ## Continuous Delivery
 
 `.github/workflows/deploy-pages.yml` runs on `main` pushes and manual dispatch:
