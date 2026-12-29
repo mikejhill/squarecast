@@ -48,7 +48,7 @@
   "overrides": {
     "@grpc/grpc-js": "^1.14.7",
     "re2js": "^2.10.0",
-    "glob": "^14.0.5",
+    "glob": "^14.0.9",
     "uuid": "^11.1.1",
     "@google-cloud/pubsub": {
       "@opentelemetry/core": "^2.8.0"
