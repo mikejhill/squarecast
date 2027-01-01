@@ -78,3 +78,18 @@ jobs:
           for result in $RESULTS; do
             [ "$result" = success ] || { echo "::error::a job finished with: $result"; exit 1; }
           done
+
+  # GitHub applies the code-scanning rule a few seconds after CodeQL ends, but looks at
+  # a waiting auto-merge only when a check reports. CI here ends at about the same time
+  # as CodeQL, so without this later report a green pull request can stay open. CodeQL
+  # runs by default setup, so no job can wait for it; this waits after CI instead.
+  # Never make it a required check.
+  settle:
+    name: Code scanning settled
+    if: github.event_name == 'pull_request'
+    needs: ci-pass
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - run: sleep 120
